@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Nanda Jefri Talantan 👋
+# Hi, I'm Nanda Jefri Talantan 
 
 **Full-Stack Web & Mobile Developer**
 
@@ -10,7 +10,7 @@ Building modern web applications with **Laravel & Vue.js** and cross-platform mo
 
 ---
 
-### 🚀 About Me
+### About Me
 - 💻 Focused on building web applications, backend APIs, POS & inventory systems, and mobile apps.
 - 🌱 Continuously learning and exploring modern software architecture & clean UI/UX.
 - 🤝 Open to collaboration on web & mobile projects.
