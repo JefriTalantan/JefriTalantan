@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Nanda Jefri Talantan 👋
+# Hi, I'm Nanda Jefri Talantan
 
 **Full-Stack Web, Mobile & AI / Computer Vision Developer**
 
@@ -10,13 +10,13 @@ Building web applications with **Laravel, Django & Vue.js**, mobile apps with **
 
 ---
 
-### 🚀 About Me
-- 💻 Experienced in developing full-stack web applications, backend APIs, POS & inventory systems, and cross-platform mobile apps.
-- 🤖 Working with **Python & Django** for **Computer Vision** and **Machine Learning** projects (face recognition, image classification, and deep learning integration).
-- 🌱 Continuously exploring modern software architecture, AI integration, and clean UI/UX.
-- 🤝 Open to collaboration on web, mobile, and AI/ML projects.
+### About Me
+- Experienced in developing full-stack web applications, backend APIs, POS & inventory systems, and cross-platform mobile apps.
+- Working with **Python & Django** for **Computer Vision** and **Machine Learning** projects (face recognition, image classification, and deep learning integration).
+- Continuously exploring modern software architecture, AI integration, and clean UI/UX.
+- Open to collaboration on web, mobile, and AI/ML projects.
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Web & Mobile**
 <p align="left">
@@ -43,7 +43,7 @@ Building web applications with **Laravel, Django & Vue.js**, mobile apps with **
 
 ---
 
-### 🌐 Connect with Me
+### Connect with Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/nanda-jefri-talantan-35406829b" target="_blank">
